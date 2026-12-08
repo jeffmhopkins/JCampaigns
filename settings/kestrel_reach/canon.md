@@ -29,6 +29,26 @@ the Halvard Dock Unions.
 - **The Graveyard:** a drift of dead warships from a war nobody in the belt remembers fighting.
 - **Corvex Toll Gate:** a checkpoint on the only fast lane out of the belt.
 
+## Plot lines
+
+Two long threads run through the mid and end stages. A mid game opens one, and the end arc
+closes it:
+
+- **The Graveyard wakes:** the dead warships are not as dead as the belt believes, and the Synod
+  has been waking them one beacon at a time. It opens in *The Synod's ledger* and closes in
+  *The old channels*.
+- **Corvex closes the belt:** the Combine means to own every lane in the Reach, and Halvard
+  Station is the last port in the way. It opens in *The toll road* and closes in *The last toll*.
+
+## People the crew may meet
+
+- **Marta Quill:** a Halvard union steward who knows the crew from old jobs.
+- **Ilse Varro:** a nervous passenger with a case she won't put down.
+- **Brother Aurel:** the Synod's buyer, who always asks what you saw.
+- **Desh Kallan:** a Corvex toll officer who is not what the Combine says he is.
+
+Only what a campaign settles becomes canon here, and only when the owner says so.
+
 ## Secrets (GM only)
 
 The Graveyard's warships were not crewed by people. Whatever ran them is still listening on the
