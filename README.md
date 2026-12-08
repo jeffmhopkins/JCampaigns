@@ -1,7 +1,8 @@
 # JCampaigns
 
-The game side of the sci-fi RPG Jerv runs in JBrain2: settings, world canon, characters and
-campaign logs. No code lives here. JBrain2 (`docs/plans/SCIFI_RPG_PLAN.md`) holds the rules
+The game side of the sci-fi RPG Jerv runs in JBrain2: the **setup**, meaning settings, world
+canon, plot outlines and pre-made characters. Ongoing campaigns are not kept here; they live on
+the box. No code lives here either. JBrain2 (`docs/plans/SCIFI_RPG_PLAN.md`) holds the rules
 engine and the agents, and implements what this repo says. When the two disagree, JBrain2 is
 fixed to match this repo, the same way the Bleepbloop lore works.
 
@@ -11,8 +12,8 @@ fixed to match this repo, the same way the Bleepbloop lore works.
 |---|---|
 | `settings/<id>/setting.yaml` | The setting pack JBrain2 loads: premise, ship, playbooks, factions, places, starter hooks, GM notes. |
 | `settings/<id>/canon.md` | The world's source of truth, in prose. It grows as campaigns settle what is true. |
-| `characters/<name>/` | One folder per roster character: `sheet.md` (playbook, dots, scars, history) and `portrait.*`. |
-| `campaigns/<name>/` | One folder per campaign: `log.md` (the story so far, game by game) and its open plot threads. |
+| `settings/<id>/plots/` | Plot outlines to start games from, by stage: `starter-*`, `mid-*`, `end-*`, `oneoff-*`. |
+| `characters/<name>/` | Pre-made characters to add to the roster: `sheet.md` (playbook, dots, drive, flaw, voice, look) and `portrait.*`. |
 
 ## Campaigns run in three stages
 
