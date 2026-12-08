@@ -23,6 +23,30 @@ fixed to match this repo, the same way the Bleepbloop lore works.
 
 One-off sessions can be played anywhere in the mid and end stages.
 
+Between games, each character takes two downtime actions (acquire, project, recover, reduce
+heat, train or indulge a vice), and spends a full experience track on an action dot or a
+playbook ability. The box keeps all of that: this repo holds only the starting point.
+
+## A plot in `setting.yaml`
+
+```yaml
+plots:
+  - id: synod_ledger          # unique within the pack
+    kind: mid                 # mid (2-3 sessions), end (3-5) or one_off (1)
+    sessions: 2
+    title: The Synod's ledger
+    pitch: >
+      What the crew are asked to do, in two or three sentences.
+    clocks:                   # the game's own clocks: 4, 6 or 8 segments
+      - {name: Corvex salvage fleet arrives, segments: 8}
+    thread:                   # mid: the thread it opens; end: the thread it closes; one_off: none
+      name: The Graveyard wakes
+      pitch: The long story this belongs to.
+```
+
+A thread's clock always has 12 segments and belongs to the campaign, so the pack names the
+thread but gives no size. A pack may not use YAML anchors or aliases.
+
 ## Rules credit
 
 The game's rules are based on Blades in the Dark (found at http://www.bladesinthedark.com/),
