@@ -44,7 +44,8 @@ plots:
       pitch: The long story this belongs to.
 ```
 
-A pack may not use YAML anchors or aliases.
+A thread's clock always has 12 segments and belongs to the campaign, so the pack names the
+thread but gives no size. A pack may not use YAML anchors or aliases.
 
 ## Rules credit
 
